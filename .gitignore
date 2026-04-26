@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# Data & models
+data/
+checkpoints/
+runs/
+*.pt
+*.wav
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Env
+.env
+*.egg
